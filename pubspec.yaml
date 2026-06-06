@@ -1,0 +1,42 @@
+name: calculadora
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: ^3.11.5
+
+dependencies:
+  flutter:
+    sdk: flutter
+  google_generative_ai: ^0.4.3
+  flutter_markdown: ^0.7.1
+  flutter_dotenv: ^5.1.0
+  google_fonts: ^6.1.0
+  lucide_icons: 0.257.0
+  shared_preferences: ^2.2.3
+  fl_chart: ^0.68.0 
+  math_expressions: ^2.3.1
+  pdf: ^3.11.1
+  printing: ^5.12.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/.env
+    - assets/logofluX.png
+
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/logofluX.png"
+  web:
+    generate: true
+    image_path: "assets/logofluX.png"
+    background_color: "#0B1121"
+    theme_color: "#3B82F6"
